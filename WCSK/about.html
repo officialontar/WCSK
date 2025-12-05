@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="/Image/logo.png">
+    <title>MD Wasi Khan - About</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="home.html">
+                    <img src="/Image/logo.png" alt="Demo Portfolio Logo" style="height: 40px; width: auto; vertical-align: middle;">
+                </a>
+            </div>
+            <div class="nav-right">
+                <div class="nav-menu" id="nav-menu">
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact Me</a></li>
+                    </ul>
+                </div>
+                <a href="#" id="theme-toggle" class="theme-toggle-link" aria-label="Toggle theme"><i class="fas fa-moon"></i></a>
+                <button class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+            </div>
+        </nav>
+    </header>
+
+    <section id="about">
+        <div class="header">
+            <h1>About Me</h1>
+            <p>A comprehensive look into my professional journey, expertise, and educational background.</p>
+        </div>
+        <div class="about-content" id="about-content">
+            <div class="skills-section">
+                <h2>Technical Skill Set</h2>
+                <div class="skills-list">
+                <div class="skill"><i class="fas fa-terminal"></i><h3>C</h3></div>
+                <div class="skill"><i class="fas fa-terminal"></i><h3>C++</h3></div>
+                <div class="skill"><i class="fab fa-python"></i><h3>Python</h3></div>
+                <div class="skill"><i class="fab fa-js-square"></i><h3>JavaScript</h3></div>
+                <div class="skill"><i class="fab fa-html5"></i><h3>HTML</h3></div>
+                <div class="skill"><i class="fab fa-css3-alt"></i><h3>CSS</h3></div>
+                <div class="skill"><i class="fab fa-bootstrap"></i><h3>Bootstrap</h3></div>
+                <div class="skill"><i class="fas fa-wind"></i><h3>Tailwind CSS</h3></div>
+                <div class="skill"><i class="fab fa-linux"></i><h3>Linux</h3></div>
+                <div class="skill"><i class="fab fa-git-alt"></i><h3>Git</h3></div>
+                <div class="skill"><i class="fab fa-github"></i><h3>GitHub</h3></div>
+                <div class="skill"><i class="fab fa-gitlab"></i><h3>GitLab</h3></div>
+                <div class="skill"><i class="fab fa-docker"></i><h3>Docker</h3></div>
+                <div class="skill"><i class="devicon-visualstudio-plain"></i><h3>VS Code</h3></div>                
+                <div class="skill"><i class="fas fa-database"></i><h3>PostgreSQL</h3></div>
+                <div class="skill"><i class="far fa-file-word"></i><h3>MS Office</h3></div>
+                <div class="skill"><i class="fas fa-palette"></i><h3>Photoshop</h3></div>
+                <div class="skill"><i class="fas fa-vector-square"></i><h3>Illustrator</h3></div>
+                <div class="skill"><i class="fas fa-drafting-compass"></i><h3>Canva</h3></div>
+                <div class="skill"><i class="fas fa-video" style="color: #00f2ea;"></i><h3>CapCut</h3></div>
+            </div>
+            </div>
+            <div class="credentials">
+                <h1>Education & Training</h1>
+                <div class="education">
+                    <ul>
+                        <li class="has-icon"><strong>Kalikaccha Pathshala High School</strong>: Secondary School Certificate (Batch 2021)</li>
+                        <li class="has-icon"><strong>Brahmanbaria Polytechnic Institute</strong>: Diploma in Computer Science & Technology (2022-2026)</li>
+                        <li class="has-icon"><strong>Training/Certification:</strong>
+                        <ul style="margin: 8px 0; padding-left: 20px; list-style: disc;">
+                        <li>European It Solutions Institute (Python Development)</li>
+                        <li>
+                        <i class="fab fa-hackerrank" style="color: #2ec866;"></i> 
+                        <strong>HackerRank</strong>: 
+                        <a href="https://www.hackerrank.com/certificates/c1123843b16b" target="_blank" 
+                           style="color: var(--color-primary); text-decoration: underline; font-weight: 600;">
+                            Python (Basic) Certificate
+                        </a>
+                        <span style="color: #888; font-size: 0.9em;">(Verified)</span>
+                    </li>
+                    </ul>
+                </div>
+            </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+    const menuToggleBtn = document.getElementById('menu-toggle-btn');
+    
+
+    if (menuToggleBtn && navMenu) {
+        menuToggleBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            menuToggleBtn.classList.toggle('active');
+        });
+    }
+
+ 
+
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const body = document.body;
+    const toggleIcon = themeToggleBtn.querySelector('i');
+
+    const lightThemeClass = 'light-mode';
+    const lightIcon = 'fa-sun';
+    const darkIcon = 'fa-moon';
+    const themeKey = 'theme';
+
+    function applyTheme(theme) {
+        if (theme === 'light') {
+            body.classList.add(lightThemeClass);
+            toggleIcon.classList.remove(darkIcon);
+            toggleIcon.classList.add(lightIcon);
+            localStorage.setItem(themeKey, 'light');
+        } else {
+            body.classList.remove(lightThemeClass);
+            toggleIcon.classList.remove(lightIcon);
+            toggleIcon.classList.add(darkIcon);
+            localStorage.setItem(themeKey, 'dark');
+        }
+    }
+
+    function toggleTheme() {
+        if (body.classList.contains(lightThemeClass)) {
+            applyTheme('dark');
+        } else {
+            applyTheme('light');
+        }
+    }
+
+    if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            toggleTheme();
+        });
+    }
+
+    const storedTheme = localStorage.getItem(themeKey);
+    applyTheme(storedTheme === 'light' ? 'light' : 'dark');
+});
+    </script>
+    <script src="script.js"></script>
+</body>
+
+<footer class="footer-minimal">
+    <div class="container">
+        <div class="footer-grid">
+
+            <!-- Quick Links (2 Columns) -->
+            <div class="footer-col quick-links">
+                <h5>Quick Links</h5>
+                <div class="links-grid">
+                    <ul>
+                        <li><a href="/home.html">Home</a></li>
+                        <li><a href="/about.html">About</a></li>
+                        <li><a href="/projects.html">Projects</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="/blogs.html">Blogs</a></li>
+                        <li><a href="/services.html">Services</a></li>
+                        <li><a href="/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-col">
+                <h5>Get in Touch</h5>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</li>
+                    <li><i class="fas fa-envelope"></i> mdwasikhan54@gmail.com</li>
+                    <li><i class="fas fa-phone"></i> +880 1888-387586</li>
+                </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="footer-col">
+                <h5>Stay Updated</h5>
+                <form>
+                    <input type="email" placeholder="Your Email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+
+            <!-- Social -->
+            <div class="footer-col">
+                <h5>Follow Me</h5>
+                <div class="social-links">
+                    <a href="https://github.com/mdwasikhan54" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/mdwasikhan54/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://x.com/wasi_khan86" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://facebook.com/mdwasikhan.fb" target="_blank"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> All rights reserved.</p>
+            <p>Designed with <strong>MD WASI KHAN</strong> in <strong>Dhaka, Bangladesh</strong></p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</html>
